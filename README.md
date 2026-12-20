@@ -17,7 +17,14 @@ Computer Programming Student at Istanbul University
 - 💻 Passionate about software development and technology.
 - 🎯 My goal is to become a Full Stack Developer.
 - 📍 Based in Istanbul, Türkiye.
+  
+### 🎓 Education
 
+- **University:** Istanbul University
+- **Department:** Computer Programming
+- **Degree:** Associate Degree
+- **Status:** Currently Studying
+ 
 ### 🛠️ Technologies I'm Learning
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
